@@ -1,0 +1,322 @@
+/* =========================================================
+   FORMULARIO DE DATOS DEL CLIENTE EN EL CARRITO
+   ========================================================= */
+
+.datos-cliente-carrito {
+  padding: 14px 20px;
+  border-top: 1px solid #ece7e1;
+  background: #fcfaf7;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.datos-cliente-carrito h3 {
+  margin: 0 0 2px;
+  font-size: 0.95rem;
+  color: #292929;
+}
+
+.campo-carrito {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.campo-carrito label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #4a4a4a;
+}
+
+.campo-carrito input,
+.campo-carrito select {
+  width: 100%;
+  padding: 9px 11px;
+  border: 1px solid #d6cfc7;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-family: inherit;
+  background: #ffffff;
+  box-sizing: border-box;
+}
+
+.campo-carrito input:focus,
+.campo-carrito select:focus {
+  outline: none;
+  border-color: #a62929;
+}
+
+.error-formulario-carrito {
+  margin: 0;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: #ffe5e5;
+  color: #9b1c1c;
+  font-size: 0.84rem;
+}
+
+.boton-pedido:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* =========================================================
+   PÁGINA DE SEGUIMIENTO EN TIEMPO REAL
+   ========================================================= */
+
+.pagina-seguimiento {
+  padding: 120px 0 70px;
+  min-height: 75vh;
+  background: #faf7f2;
+}
+
+.pagina-seguimiento h1 {
+  margin: 8px 0 10px;
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  color: #231f20;
+}
+
+.buscador-seguimiento {
+  max-width: 520px;
+  margin: 24px auto 12px;
+  display: flex;
+  gap: 10px;
+}
+
+.buscador-seguimiento input {
+  flex: 1;
+  padding: 13px 16px;
+  border: 2px solid #dfd7cd;
+  border-radius: 10px;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+.buscador-seguimiento input:focus {
+  outline: none;
+  border-color: #a62929;
+}
+
+.acceso-ultimo-pedido {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.acceso-ultimo-pedido a {
+  color: #a62929;
+  font-weight: 600;
+  text-decoration: underline;
+  font-size: 0.92rem;
+}
+
+.alerta-seguimiento {
+  max-width: 720px;
+  margin: 18px auto;
+  padding: 14px 18px;
+  border-radius: 10px;
+  font-weight: 500;
+}
+
+.alerta-seguimiento.error {
+  background: #ffe4e4;
+  color: #9b1c1c;
+  border: 1px solid #f5bcbc;
+}
+
+.tarjeta-seguimiento {
+  max-width: 760px;
+  margin: 24px auto 0;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+  border: 1px solid #eee7de;
+}
+
+.cabecera-tarjeta-seguimiento {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #eee7de;
+}
+
+.etiqueta-codigo {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  color: #8c7f73;
+}
+
+.cabecera-tarjeta-seguimiento h2 {
+  margin: 4px 0;
+  font-size: 1.9rem;
+  color: #a62929;
+  letter-spacing: 1px;
+}
+
+.subtitulo-cliente {
+  margin: 0;
+  color: #555;
+}
+
+.estado-actual-box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+}
+
+.badge-estado {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.estado-pendiente {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.estado-en_preparacion {
+  background: #ffedd5;
+  color: #9a3412;
+}
+
+.estado-listo_o_en_camino {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.estado-entregado {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.estado-cancelado {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.indicador-vivo {
+  font-size: 0.8rem;
+  color: #15803d;
+  font-weight: 600;
+}
+
+.linea-pasos-seguimiento {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin: 26px 0;
+  text-align: center;
+}
+
+.paso-seguimiento {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: #9ca3af;
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.circulo-paso {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #f3efe9;
+  color: #78716c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  border: 2px solid #e5ded5;
+  transition: all 0.25s ease;
+}
+
+.paso-seguimiento.completado {
+  color: #292524;
+}
+
+.paso-seguimiento.completado .circulo-paso {
+  background: #a62929;
+  border-color: #a62929;
+  color: #ffffff;
+}
+
+.paso-seguimiento.actual .circulo-paso {
+  box-shadow: 0 0 0 5px rgba(166, 41, 41, 0.2);
+  transform: scale(1.06);
+}
+
+.detalles-entrega-seguimiento {
+  background: #faf7f2;
+  padding: 14px 18px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  font-size: 0.92rem;
+  color: #444;
+}
+
+.detalles-entrega-seguimiento p {
+  margin: 6px 0;
+}
+
+.resumen-productos-seguimiento h3 {
+  margin: 0 0 12px;
+  font-size: 1.05rem;
+}
+
+.lista-items-seguimiento {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.lista-items-seguimiento li {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px dashed #e5ded5;
+}
+
+.total-seguimiento {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 14px;
+  font-size: 1.2rem;
+  color: #231f20;
+}
+
+.acciones-seguimiento {
+  margin-top: 24px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 640px) {
+  .linea-pasos-seguimiento {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  .estado-actual-box {
+    align-items: flex-start;
+  }
+
+  .buscador-seguimiento {
+    flex-direction: column;
+  }
+}
